@@ -1,0 +1,1 @@
+// Here I will be placing less "logical" and more mathematical queries that I find along the way
